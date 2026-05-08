@@ -1,0 +1,7 @@
+.claude/
+out/
+*.csv
+*.parquet
+__pycache__/
+*.pyc
+.DS_Store
